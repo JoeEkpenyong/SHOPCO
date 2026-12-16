@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Satoshi", sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+/* Archivo Black gives headings a bold, wider display style without Anton’s condensed look. */
+h1,
+h2,
+.font-display {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+/* Keep small interface text regular-weight throughout the storefront. */
+.text-xs,
+.text-sm {
+  font-weight: 400 !important;
+}
